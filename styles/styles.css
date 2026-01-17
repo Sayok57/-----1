@@ -1,0 +1,354 @@
+*{
+    font-family: 'Helvetica';
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    background: #111315;
+}
+.display{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 32px;
+}
+.mainSection{
+    display: flex;
+    flex-direction: column;
+    padding-left: 40px;
+    gap: 32px;
+}
+.menu{
+    display: flex;
+    flex-direction: column;
+    width: 230px;
+    height: 1024px;
+    background: #1A1D1F;
+}
+.logo{
+    padding-top: 21px;
+    padding-bottom: 24px;
+    padding-left: 25px;
+    padding-right: 3px;
+}
+.hr{
+    width: 230px;
+    height: 2px;
+    background: #111315;
+}
+.sideMenu{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-top: 47px;
+    padding-left: 41px;
+    height: 304;
+    p{
+        align-items: center;
+        display: flex;
+        gap: 16px;
+        font-size: 16px;
+        color: gray;
+        font-weight: 400;
+    }
+}
+.gap{
+    height: 349px;
+}
+.nav{
+    display: flex;
+    width: 1210px;
+    height: 121px;
+    background: #1A1D1F;
+    padding-top: 32px;
+    padding-bottom: 32px;
+    padding-left: 40px;
+    padding-right: 40px;
+    justify-content: space-between;
+}
+.search{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 20px;
+    width: 354px;
+    height: 52px;
+    background-color: #111315;
+    border-radius: 8px;
+    p{
+        align-items: center;
+        display: flex;
+        gap: 16px;
+        font-size: 16px;
+        color: gray;
+        font-weight: 400;
+    }
+}
+.rightBlock{
+    display: flex;
+    gap: 20px;
+    width: 124px;
+    height: 52px;
+}
+.notification{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 10px;
+    background: #111315;
+}
+.overview{
+    h2{
+        font-size: 24px;
+        font-weight: 600;
+        color: white;
+    }
+}
+.profileContainer{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 1130px;
+    height: 301px;
+    border-radius: 10px;
+    background: #1A1D1F;
+}
+.cover{
+    display: flex;
+    background-image: url('../assets/images/Rectangle\ 29840.svg');
+    height: 180px;
+    padding-left: 1001px;
+    padding-top: 116px;
+}
+.coverEditor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 105px;
+    height: 40px;
+    border-radius: 30px;
+    filter: opacity(40%);
+    background: white;
+    p{
+        color: white;
+        font-weight: 400;
+        font-size: 16px;
+    }
+}
+.profileInfo{
+    display: flex;
+    flex-direction: row;
+    height: 121px;
+    padding-left: 216px;
+    padding-top: 31px;
+}
+.profileBlock{
+    display: flex;
+    width: 890px;
+    height: 59px;
+    gap: 649px;
+    align-items: center;
+}
+.nameStatus{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    h3{
+        color: white;
+        font-size: 20px;
+        font-weight: 500;
+    }
+    p{
+        font-size: 14px;
+        font-weight: 300;
+        color: gray;
+    }
+}
+.profileEditor{
+    display: flex;
+    width: 122px;
+    height: 46px;
+    border-radius: 6px;
+    justify-content: center;
+    align-items: center;
+    background: #499BFC;
+    p{
+        color: white;
+        font-size: 16px;
+        font-weight: 400;
+    }
+}
+.avatar{
+    position: absolute;
+    top: 117px;
+    left: 24px;
+}
+.offersContainer{
+    display: flex;
+    flex-direction: column;
+    width: 1130px;
+    height: 480px;
+    background: #1A1D1F;
+    border-radius: 10px;
+    padding-left: 32px;
+    padding-top: 32px;
+    gap: 32px;
+}
+.offerStatusContainer{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 346px;
+    height: 52px;
+}
+.offer1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 102px;
+    height: 52px;
+    border-radius: 8px;
+    background: #111315;
+    cursor: pointer;
+    p{
+        color: gray;
+        font-size: 16px;
+        font-weight: 400;
+    }
+}
+.offer2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 165px;
+    height: 52px;
+    border-radius: 8px;
+    background: #111315;
+    cursor: pointer;
+    p{
+        color: gray;
+        font-size: 16px;
+        font-weight: 400;
+    }
+}
+.offer1:hover{
+    animation: offerHover 0.2s ease forwards; 
+}
+.offer2:hover{
+    animation: offerHover 0.2s ease forwards; 
+}
+.offerActive{
+    background: #499BFC !important;
+    color: white !important;
+}
+.offerActive:hover {
+    background: #499BFC !important;
+}
+.offerAnim{
+    animation: offerBoxAnim 0.2s ease forwards;
+    p{
+        animation: offerTextAnim 0.2s ease forwards;
+    }
+}
+@keyframes offerHover{
+    from{
+        transform: scale();
+    }
+    to{
+        transform: scale(1.05);
+        
+    }
+}
+@keyframes offerBoxAnim{
+    from{
+        background: #111315;
+    }
+    to{
+        background: #499BFC;
+    }
+}
+@keyframes offerTextAnim{
+    from{
+        color: gray
+    }
+    to{
+        color: white;
+    }
+}
+.offerCardsContainer{
+    display: flex;
+    flex-direction: row;
+    height: 365px;
+    width: 1006px;
+    gap: 30px;
+}
+.offerCard{
+    display: flex;
+    flex-direction: column;
+    background: #111315;
+    width: 244px;
+    height: 365px;
+    border-radius: 10px;
+    gap: 16px;
+}
+.offerCardImage{
+    padding-top: 12px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+.offerCardInfo{
+    display: flex;
+    flex-direction: column;
+    width: 185px;
+    height: 98px;
+    padding-left: 20px;
+    h3{
+        font-size: 18px;
+        font-weight: 500;
+        color: white;
+        padding-bottom: 8px;
+    }
+    p{
+        font-size: 14px;
+        font-weight: 300;
+        color: gray;
+        padding-bottom: 12px;
+        width: 185px;
+    }
+    h4{
+        display: flex;
+        font-size: 20px;
+        font-weight: 500;
+        color: #499BFC;
+        p{
+            padding-top: 5px;
+            align-items: center;
+            font-size: 14px;
+            font-weight: 300;
+            color: gray;
+        }
+    }
+}
+.hr2{
+    width: 244px;
+    height: 2px;
+    background: #1A1D1F;
+}
+.offerCardView{
+    padding-left: 84px;
+    padding-right: 84px;
+    padding-bottom: 16px;
+    p{
+        font-size: 14px;
+        font-weight: 300;
+        color: #499BFC;
+    }
+}
